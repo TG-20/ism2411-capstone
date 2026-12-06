@@ -1,7 +1,7 @@
 """
 ISM2411 Capstone - Shipping & Delivery Analysis
 Author: Toghrul Guliyev
-Date:   [Submission Date]
+Date:   December 6, 2026
 
 Business Questions:
   1. Which carrier keeps its delivery promises best, and which one worst?
