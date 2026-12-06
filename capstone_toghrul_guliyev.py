@@ -11,7 +11,7 @@ Business Questions:
      or does it depend on the warehouse?
   4. Is there a seasonal pattern in late deliveries across 2025?
 
-AI Disclosure: [What, if anything, you used AI for]
+AI Disclosure: Used Claude (AI) to help about the charts and the video script
 """
 
 import pandas as pd
