@@ -1,4 +1,4 @@
-**▶ Video walkthrough (5 min): https://youtu.be/TlsFG-nHi-0**
+**▶ Video walkthrough (5 min): https://youtu.be/TgyXYYB9UJA**
 
 # ISM2411 Capstone – Shipping & Delivery Analysis
 Toghrul Guliyev · Which carrier keeps its promises, and what do late deliveries cost?
